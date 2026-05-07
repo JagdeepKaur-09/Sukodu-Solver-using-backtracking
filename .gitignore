@@ -1,0 +1,13 @@
+# Compiled binary
+*.exe
+*.out
+*.o
+
+# VS Code (keep launch.json and tasks.json for easy setup, ignore personal settings)
+.vscode/settings.json
+.vscode/c_cpp_properties.json
+
+# Build folders
+build/
+Debug/
+Release/

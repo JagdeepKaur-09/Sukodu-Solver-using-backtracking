@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Sudoku Solver",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-std=c++11",
+                "-Wall",
+                "-O2",
+                "-o",
+                "${workspaceFolder}/sudoku_solver.exe",
+                "${workspaceFolder}/main.cpp",
+                "${workspaceFolder}/sudoku.cpp"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "detail": "Compiles main.cpp + sudoku.cpp into sudoku_solver.exe"
+        }
+    ]
+}
